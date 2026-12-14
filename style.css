@@ -1,5 +1,4 @@
 :root { --fundo:#f5e6f9; --cartao:#fff; --texto:#231727; --verde:#7b2a91; --destaque:#7b2a91; --borda:#dcc3e3; --erro:#a3261b; color-scheme:light }
-@media (prefers-color-scheme:dark) { :root { --fundo:#101815; --cartao:#19251f; --texto:#e7eee9; --destaque:#6fc3a8; --borda:#33453d; --erro:#ff9a90 } }
 * { box-sizing:border-box }
 [hidden] { display:none !important }
 body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.5 system-ui,sans-serif }
