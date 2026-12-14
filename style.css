@@ -1,4 +1,4 @@
-:root { --fundo:#eef2ee; --cartao:#fff; --texto:#17231f; --verde:#173f35; --destaque:#1f6f5b; --borda:#c9d3cd; --erro:#a3261b; color-scheme:light dark }
+:root { --fundo:#f5e6f9; --cartao:#fff; --texto:#231727; --verde:#7b2a91; --destaque:#7b2a91; --borda:#dcc3e3; --erro:#a3261b; color-scheme:light }
 @media (prefers-color-scheme:dark) { :root { --fundo:#101815; --cartao:#19251f; --texto:#e7eee9; --destaque:#6fc3a8; --borda:#33453d; --erro:#ff9a90 } }
 * { box-sizing:border-box }
 [hidden] { display:none !important }
